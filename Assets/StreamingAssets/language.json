@@ -30,7 +30,8 @@
       "stage1Text20": 140,
       "stage1Text21": 180,
       "stage1Text22": 140,
-      "stage1Text23": 90
+      "stage1Text23": 180,
+      "stage1Text24": 180
     }
   },
   "en": {
@@ -57,13 +58,14 @@
       "stage1Text14": "Use the button to switch the light source on and off. Observe what happens to the shadow. Does the object casting the shadow change in any way?",
       "stage1Text15": "Think about what you just observed and what you know about matter. Select the statements that correctly describe the mass and volume of a shadow.",
       "stage1Text16": "Well done! A shadow forms when an object blocks light. A shadow is not matter because it has neither mass nor volume.",
-      "stage1Text17": "",
-      "stage1Text18": "This is the shadow cast by the cube. The cube blocks some of the light from the light source, so less light reaches this part of the table. The shadow shows where the light is blocked. The cube has mass and takes up space, but the shadow itself has no mass.",
-      "stage1Text19": "Select all correct statements about the mass and volume of this shadow.",
-      "stage1Text20": "On this table are some sugar cubes. Select them to take a closer look.",
-      "stage1Text21": "Sugar cubes are made of tiny sugar crystals pressed together. When sugar dissolves in water, its particles spread throughout the water. The sugar is still there, even though its particles are too small to see.",
-      "stage1Text22": "Select all correct statements about the mass and volume of sugar.",
-      "stage1Text23": "Oh look, a tank of water has appeared inside the lab. Let's go look at it."
+      "stage1Text17": "On this table is a measuring cup sitting on a set of scales. Click the cup to investigate the properties of water. Click the cross to leave the table.",
+      "stage1Text18": "Use the buttons to fill and empty the measuring cup. Observe the water level and the reading on the scales. What changes as you add more water?",
+      "stage1Text19": "Think about what you just observed. Select all correct statements about the mass and volume of water.",
+      "stage1Text20": "Well done! Adding water increases the mass shown on the scales. The water also takes up space inside the cup. Water has both mass and volume, which means it is matter.",
+      "stage1Text21": "On this table are several sugar cubes and a bowl. Select the sugar cubes to take a closer look or click the cross to leave the table.",
+      "stage1Text22": "Click a sugar cube to pick it up, then click the bowl to place it inside. What happens to the mass and volume readings as you add or remove sugar cubes?",
+      "stage1Text23": "Think about what you just observed and what you know about matter. Select the statements that correctly describe the mass and volume of the sugar cubes.",
+      "stage1Text24": "Well done! Sugar cubes are made of matter because they have mass and take up space. Adding more sugar cubes increases both the total mass and volume of the sugar."
   },
 
   "es": {

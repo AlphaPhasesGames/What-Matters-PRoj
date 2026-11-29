@@ -8,7 +8,8 @@ namespace Alpha.Phases.What.Matters
         public Transform labTable3;
         public Transform labTable4;
         public Transform labTable5;
-       // public Transform checklostPos;
+        public Transform labTableWater;
+        // public Transform checklostPos;
         public Transform tankCamPosition;
 
         public Camera tableCam;
@@ -29,7 +30,9 @@ namespace Alpha.Phases.What.Matters
 
         public void GoToTable5() => MoveCamera(labTable5);
 
-       // public void GoToCheckList() => MoveCamera(checklostPos);
+        public void GoToTable6() => MoveCamera(labTableWater);
+
+        // public void GoToCheckList() => MoveCamera(checklostPos);
 
         public void GoToTank() => MoveCamera(tankCamPosition);
         private void MoveCamera(Transform target)

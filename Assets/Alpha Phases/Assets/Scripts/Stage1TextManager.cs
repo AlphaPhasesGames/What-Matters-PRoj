@@ -33,6 +33,8 @@ namespace Alpha.Phases.What.Matters
         public GameObject[] modelArray;
         public GameObject textPanal;
 
+        public BoxCollider sugarCollider;
+
         public bool panalOpen;
         public bool runOnce;
         public bool runOnce2;
@@ -201,50 +203,60 @@ namespace Alpha.Phases.What.Matters
                     textPanal.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
                     break;
-                case 16:// incorrect shadow           
+                case 16:// look at water table
                     playerModel.gameObject.SetActive(false);
                     playerCont.moveSpeed = 0;
                     textPanal.gameObject.SetActive(true);
                     closeTableView.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
                     break;
-                case 17:// look at shadow itself
+                case 17:// water itself and game       
                     textPanal.gameObject.SetActive(true);
-                    backwardsButton.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);
+                    camMan.GoToTable6();
                     StartCoroutine(DelayTextButton());
                     break;
-                case 18:// shadow Properties
+                case 18:// water propeties         
+                    textPanal.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);                   
+                    break;
+                case 19:// water correct
                     textPanal.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
                     StartCoroutine(EnableCross());
                     break;
-                case 19:// Look at sugar table
+                case 20: // Suger Look Table
                     playerModel.gameObject.SetActive(false);
                     playerCont.moveSpeed = 0;
                     textPanal.gameObject.SetActive(true);
                     closeTableView.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
-                    break;
-                case 20:// Look at sugar
-                    textPanal.gameObject.SetActive(true);
-                    backwardsButton.gameObject.SetActive(false);
-                    StartCoroutine(DelayTextButton());
+                    sugarCollider.enabled = true;
                     break;                  
-                case 21:// Sugar properties
+                case 21:// Suger Experiement
                     textPanal.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
-                    StartCoroutine(EnableCross());
+
+                    sugarCollider.enabled = false;
+                    StartCoroutine(DelayTextButton());
                     break;
                 case 22:
-                    camMan.GoToTank();
-                    tankAnim.SetBool("floor", true);
                     textPanal.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);
                     StartCoroutine(EnableCross());
+                    /* camMan.GoToTank();
+                     tankAnim.SetBool("floor", true);
+                     textPanal.gameObject.SetActive(true);
+                     StartCoroutine(EnableCross());*/
                     break;
                 case 23:
+                    textPanal.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);
+                    StartCoroutine(EnableCross());
+                    break;
+                case 24:
                     textPanal.gameObject.SetActive(false);
-                    break;                    
-                
+                    break;
 
             }
         }
@@ -267,7 +279,7 @@ namespace Alpha.Phases.What.Matters
                 forwardButton.gameObject.SetActive(false);
 
                 // Only run DelayTextButton if the next arrayPos is not 2
-                if (arrayPos != 2 & arrayPos != 6 & arrayPos != 7 & arrayPos != 9 & arrayPos != 10 & arrayPos != 11 & arrayPos != 12 & arrayPos != 13 & arrayPos != 15 & arrayPos != 17 & arrayPos != 18)
+                if (arrayPos != 2 & arrayPos != 6 & arrayPos != 7 & arrayPos != 9 & arrayPos != 10 & arrayPos != 11 & arrayPos != 12 & arrayPos != 13 & arrayPos != 15 & arrayPos != 17 & arrayPos != 18 & arrayPos != 19)
                 {
                     StartCoroutine(DelayTextButton());
                 }
@@ -338,7 +350,7 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(4);
             //playerMoveScript.enabled = true;
             textPanal.gameObject.SetActive(false);
-            arrayPos = 22;
+            arrayPos = 24;
             //playerCont.moveSpeed = 5;
             Debug.Log("This start coRoutine Runs");
 
@@ -349,7 +361,7 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(7);
             //playerMoveScript.enabled = true;
             textPanal.gameObject.SetActive(false);
-            arrayPos = 44;
+            arrayPos = 24;
             playerCont.moveSpeed = 8;
             Debug.Log("This start coRoutine Runs");
 
@@ -381,7 +393,7 @@ namespace Alpha.Phases.What.Matters
             textPanal.gameObject.SetActive(false);
 
             positionChanged = false;
-            arrayPos = 23;
+            arrayPos = 24;
 
             playerCont.moveSpeed = 8;
             crossButton1.gameObject.SetActive(false);
@@ -395,7 +407,7 @@ namespace Alpha.Phases.What.Matters
             playerModel.gameObject.SetActive(true);
             playerCont.moveSpeed = 8;
             positionChanged = true;
-            arrayPos = 23;
+            arrayPos = 24;
             //textPanal.gameObject.SetActive(false);
 
         }
