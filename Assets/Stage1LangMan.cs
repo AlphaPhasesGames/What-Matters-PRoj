@@ -40,10 +40,12 @@ namespace Alpha.Phases.What.Matters
 
         public TextMeshProUGUI journalPage1;
         public TextMeshProUGUI journalPage2;
+        public TextMeshProUGUI journalPage3;
+        public TextMeshProUGUI journalPage4;
+        public TextMeshProUGUI journalPage5;
 
         public TextMeshProUGUI task1;
         public TextMeshProUGUI task2;
-        public TextMeshProUGUI task3;
 
 
 
@@ -51,6 +53,12 @@ namespace Alpha.Phases.What.Matters
         {
             JSONNode defs = SharedState.LanguageDefs;
 
+
+            journalPage1.text = defs["stage1Journal1"];
+            journalPage2.text = defs["stage1Journal2"];
+            journalPage3.text = defs["stage1Journal3"];
+            journalPage4.text = defs["stage1Journal4"];
+            journalPage5.text = defs["stage1Journal5"];
 
             stage1Text1.text = defs["stage1Text1"];
             stage1Text2.text = defs["stage1Text2"];
@@ -81,12 +89,10 @@ namespace Alpha.Phases.What.Matters
             stage1Text27.text = defs["stage1Text27"];
             stage1Text28.text = defs["stage1Text28"];
 
-            journalPage1.text = defs["stage1Journal"];
-            //journalPage2.text = defs["stage2Journal2"];
+
 
             task1.text = defs["stage1Task1"];
             task2.text = defs["stage1Task2"];
-            task3.text = defs["stage1Task3"];
 
         }
 
