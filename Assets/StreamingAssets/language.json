@@ -31,7 +31,11 @@
       "stage1Text21": 180,
       "stage1Text22": 140,
       "stage1Text23": 180,
-      "stage1Text24": 180
+      "stage1Text24": 180,
+      "stage1Text25": 200,
+      "stage1Text26": 200,
+      "stage1Text27": 200,
+      "stage1Text28": 200
     }
   },
   "en": {
@@ -65,7 +69,11 @@
       "stage1Text21": "On this table are several sugar cubes and a bowl. Select the sugar cubes to take a closer look or click the cross to leave the table.",
       "stage1Text22": "Click a sugar cube to pick it up, then click the bowl to place it inside. What happens to the mass and volume readings as you add or remove sugar cubes?",
       "stage1Text23": "Think about what you just observed and what you know about matter. Select the statements that correctly describe the mass and volume of the sugar cubes.",
-      "stage1Text24": "Well done! Sugar cubes are made of matter because they have mass and take up space. Adding more sugar cubes increases both the total mass and volume of the sugar."
+      "stage1Text24": "Well done! Sugar cubes are made of matter because they have mass and take up space. Adding more sugar cubes increases both the total mass and volume of the sugar.",
+      "stage1Text25": "On this table is a balloon attached to a compressed air cylinder. Select the balloon to take a closer look or click the cross to leave the table.",
+      "stage1Text26": "This machine measures the mass and volume of the air inside the balloon. Use the buttons to inflate and deflate it. What happens to the readings as air enters or leaves the balloon?",
+      "stage1Text27": "Think about what you just observed and what you know about matter. Select the statements that correctly describe the mass and volume of the air inside the balloon.",
+      "stage1Text28": "Well done! Air is made of tiny particles that are too small to see. These particles move freely and spread throughout the balloon. Although we cannot see the air, we can measure its mass and volume. This shows us that air is matter."
   },
 
   "es": {

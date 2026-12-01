@@ -10,6 +10,8 @@ namespace Alpha.Phases.What.Matters
     {
         public SimpleRobotMovement playerCont;
         public Stage1CameraPositionManager camMan;
+        [Header("Experiment Tracker")]
+        public Stage1ExperiementTracker experimentTracker;
         public GameObject playerModel;
        // public JournalOpenButton journalOpen;
         public bool hasScrolled;
@@ -173,7 +175,7 @@ namespace Alpha.Phases.What.Matters
                case 10: // Lamp Correct
                     textPanal.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(true);
-                    StartCoroutine(EnableCross());
+                    //StartCoroutine(EnableCross());
                     break;
                case 11: // Incorrect, come back later.
                     textPanal.gameObject.SetActive(true);
@@ -223,7 +225,7 @@ namespace Alpha.Phases.What.Matters
                 case 19:// water correct
                     textPanal.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
-                    StartCoroutine(EnableCross());
+                    //StartCoroutine(EnableCross());
                     break;
                 case 20: // Suger Look Table
                     playerModel.gameObject.SetActive(false);
@@ -243,7 +245,7 @@ namespace Alpha.Phases.What.Matters
                 case 22:
                     textPanal.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
-                    StartCoroutine(EnableCross());
+                   // StartCoroutine(EnableCross());
                     /* camMan.GoToTank();
                      tankAnim.SetBool("floor", true);
                      textPanal.gameObject.SetActive(true);
@@ -252,9 +254,44 @@ namespace Alpha.Phases.What.Matters
                 case 23:
                     textPanal.gameObject.SetActive(true);
                     backwardsButton.gameObject.SetActive(false);
-                    StartCoroutine(EnableCross());
+                    //StartCoroutine(EnableCross());
                     break;
-                case 24:
+                case 24: // balloo Look Table
+                    playerModel.gameObject.SetActive(false);
+                    playerCont.moveSpeed = 0;
+                    textPanal.gameObject.SetActive(true);
+                    closeTableView.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);
+                    sugarCollider.enabled = true;
+                    break;
+                case 25:// baloon Experiement
+                    textPanal.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);
+
+                    sugarCollider.enabled = false;
+                    StartCoroutine(DelayTextButton());
+                    break;
+                case 26:// baloon predict
+                    textPanal.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);
+
+                    sugarCollider.enabled = false;
+                    break;
+                case 27:// balloon success
+                    textPanal.gameObject.SetActive(true);
+                    backwardsButton.gameObject.SetActive(false);
+
+                    sugarCollider.enabled = false;
+                  
+                    break;
+                case 28:
+                    playerModel.gameObject.SetActive(true);
+                    playerCont.moveSpeed = 8;
+                    textPanal.gameObject.SetActive(true);
+                    closeTableView.gameObject.SetActive(false);
+                    backwardsButton.gameObject.SetActive(false);
+                    break;
+                case 29:
                     textPanal.gameObject.SetActive(false);
                     break;
 
@@ -350,7 +387,7 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(4);
             //playerMoveScript.enabled = true;
             textPanal.gameObject.SetActive(false);
-            arrayPos = 24;
+            arrayPos = 29;
             //playerCont.moveSpeed = 5;
             Debug.Log("This start coRoutine Runs");
 
@@ -361,7 +398,7 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(7);
             //playerMoveScript.enabled = true;
             textPanal.gameObject.SetActive(false);
-            arrayPos = 24;
+            arrayPos = 29;
             playerCont.moveSpeed = 8;
             Debug.Log("This start coRoutine Runs");
 
@@ -393,23 +430,27 @@ namespace Alpha.Phases.What.Matters
             textPanal.gameObject.SetActive(false);
 
             positionChanged = false;
-            arrayPos = 24;
+            arrayPos = 29;
 
             playerCont.moveSpeed = 8;
             crossButton1.gameObject.SetActive(false);
         }
-        
+
         public void CloseTableVeiw()
         {
-           
             objectCam.gameObject.SetActive(false);
             playerCam.gameObject.SetActive(true);
             playerModel.gameObject.SetActive(true);
-            playerCont.moveSpeed = 8;
-            positionChanged = true;
-            arrayPos = 24;
-            //textPanal.gameObject.SetActive(false);
 
+            playerCont.moveSpeed = 8;
+
+            if (experimentTracker.TryStartTask2())
+            {
+                return;
+            }
+
+            positionChanged = true;
+            arrayPos = 29;
         }
 
         public IEnumerator ChangeScene()
@@ -417,12 +458,12 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(4);
             SceneManager.LoadScene("Stage 2 newspapers");
         }
-
+        /*
         public void GoToPos10() //  this function fires to move the text box to posiiton 10 or 9 in the array.
         {
             positionChanged = true;
             arrayPos = 9;
-        }
+        }*/
 
         
     }

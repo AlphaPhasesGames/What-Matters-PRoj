@@ -31,6 +31,11 @@ namespace Alpha.Phases.What.Matters
         public TextMeshProUGUI stage1Text21;
         public TextMeshProUGUI stage1Text22;
         public TextMeshProUGUI stage1Text23;
+        public TextMeshProUGUI stage1Text24;
+        public TextMeshProUGUI stage1Text25;
+        public TextMeshProUGUI stage1Text26;
+        public TextMeshProUGUI stage1Text27;
+        public TextMeshProUGUI stage1Text28;
 
 
         public TextMeshProUGUI journalPage1;
@@ -70,7 +75,11 @@ namespace Alpha.Phases.What.Matters
             stage1Text21.text = defs["stage1Text21"];
             stage1Text22.text = defs["stage1Text22"];
             stage1Text23.text = defs["stage1Text23"];
-
+            stage1Text24.text = defs["stage1Text24"];
+            stage1Text25.text = defs["stage1Text25"];
+            stage1Text26.text = defs["stage1Text26"];
+            stage1Text27.text = defs["stage1Text27"];
+            stage1Text28.text = defs["stage1Text28"];
 
             journalPage1.text = defs["stage1Journal"];
             //journalPage2.text = defs["stage2Journal2"];

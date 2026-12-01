@@ -14,6 +14,11 @@ namespace Alpha.Phases.What.Matters
             public int selectionGroup;
         }
 
+        [Header("Experiment Progress")]
+        public bool experimentCompleted;
+        public bool completionRegistered;
+        public Stage1ExperiementTracker experimentManager;
+
         [Header("Statements")]
         public Statement[] statements;
 
@@ -77,6 +82,8 @@ namespace Alpha.Phases.What.Matters
         public void CloseView()
         {
             textMan.CloseTableVeiw();
+
+            experimentManager.TryStartTask2();
         }
 
         public void ConfirmSelection()
@@ -85,14 +92,23 @@ namespace Alpha.Phases.What.Matters
             {
                 textMan.positionChanged = true;
                 textMan.arrayPos = correctDialogue;
+
+                experimentCompleted = true;
+
+                if (!completionRegistered)
+                {
+                    completionRegistered = true;
+                    experimentManager.CheckExperimentProgress();
+                }
             }
             else
             {
                 textMan.positionChanged = true;
                 textMan.arrayPos = incorrectDialogue;
-               // CloseView();
             }
         }
+
+       
 
     }
 }
