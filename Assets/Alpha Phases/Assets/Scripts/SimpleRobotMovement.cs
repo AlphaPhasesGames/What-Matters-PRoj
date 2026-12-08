@@ -45,5 +45,16 @@ namespace Alpha.Phases.What.Matters
             bool isWalking = Mathf.Abs(moveInput) > 0.01f;
             animator.SetBool("isWalking", isWalking);
         }
+
+        public void TeleportPlayer(Transform target)
+        {
+            controller.enabled = false;
+
+            transform.SetPositionAndRotation(target.position, target.rotation);
+
+            verticalVelocity = 0f;
+
+            controller.enabled = true;
+        }
     }
 }

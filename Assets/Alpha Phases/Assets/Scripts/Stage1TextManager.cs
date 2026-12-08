@@ -13,7 +13,9 @@ namespace Alpha.Phases.What.Matters
         [Header("Experiment Tracker")]
         public Stage1ExperiementTracker experimentTracker;
         public GameObject playerModel;
-       // public JournalOpenButton journalOpen;
+        public GameObject playerItself;
+        public GameObject scalesPanal;
+        // public JournalOpenButton journalOpen;
         public bool hasScrolled;
         public GameObject currentTextSection;
         public int arrayPos;
@@ -30,7 +32,12 @@ namespace Alpha.Phases.What.Matters
         public Camera playerCam;
         public Camera objectCam;
 
-        public Animator tankAnim;
+        public GameObject tank;
+
+        public GameObject tableSugarToHide;
+        public GameObject tableSugarToShow;
+        public GameObject pastTableCollider;
+        public GameObject movePos;
 
         public GameObject[] modelArray;
         public GameObject textPanal;
@@ -290,8 +297,62 @@ namespace Alpha.Phases.What.Matters
                     textPanal.gameObject.SetActive(true);
                     closeTableView.gameObject.SetActive(false);
                     backwardsButton.gameObject.SetActive(false);
+                    pastTableCollider.gameObject.SetActive(false);
+                    MainGameManager.Instance.currentTask = 2;
+                    MainGameManager.Instance.SaveTaskS1();
+                    tank.gameObject.SetActive(true);
+                    playerCont.TeleportPlayer(movePos.transform);
+                    //tableSugarToShow.gameObject.SetActive(true);
+                    tableSugarToHide.gameObject.SetActive(false);
+                   // tankAnim.SetBool("floor", true);
                     break;
                 case 29:
+                    scalesPanal.gameObject.SetActive(true);
+                    textPanal.gameObject.SetActive(true);
+                    playerModel.gameObject.SetActive(false);
+                    backwardsButton.gameObject.SetActive(false);
+                    playerCont.moveSpeed = 0;
+                    StartCoroutine(DelayTextButton());
+                    break;
+                case 30:
+                    backwardsButton.gameObject.SetActive(true);
+                    StartCoroutine(DelayTextButton());
+                    
+                    break;
+                case 31:
+                    StartCoroutine(DelayTextButton());
+                    break;
+                case 32:
+                    
+                    break;
+                case 33:
+                    textPanal.gameObject.SetActive(true);
+                    StartCoroutine(DelayTextButton());
+                    break;
+                case 34:
+                    
+                    break;
+                case 35:
+                    textPanal.gameObject.SetActive(true);
+                    StartCoroutine(GoToPos10());
+                    break;
+                case 36:
+                    textPanal.gameObject.SetActive(true);
+                    StartCoroutine(DelayTextButton());
+                    break;
+                case 37:
+                    StartCoroutine(DelayTextButton());
+                    break;
+                case 38:
+                    StartCoroutine(DelayTextButton());
+                    break;
+                case 39:
+                    scalesPanal.gameObject.SetActive(false);
+                    break;
+                case 40:
+                    textPanal.gameObject.SetActive(false);
+                    break;
+                case 41:
                     textPanal.gameObject.SetActive(false);
                     break;
 
@@ -316,7 +377,7 @@ namespace Alpha.Phases.What.Matters
                 forwardButton.gameObject.SetActive(false);
 
                 // Only run DelayTextButton if the next arrayPos is not 2
-                if (arrayPos != 2 & arrayPos != 6 & arrayPos != 7 & arrayPos != 9 & arrayPos != 10 & arrayPos != 11 & arrayPos != 12 & arrayPos != 13 & arrayPos != 15 & arrayPos != 17 & arrayPos != 18 & arrayPos != 19)
+                if (arrayPos != 2 & arrayPos != 6 & arrayPos != 7 & arrayPos != 9 & arrayPos != 10 & arrayPos != 11 & arrayPos != 12 & arrayPos != 13 & arrayPos != 15 & arrayPos != 17 & arrayPos != 18 & arrayPos != 19 & arrayPos != 26 & arrayPos != 27 & arrayPos != 32 & arrayPos != 34 & arrayPos != 39)
                 {
                     StartCoroutine(DelayTextButton());
                 }
@@ -387,7 +448,7 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(4);
             //playerMoveScript.enabled = true;
             textPanal.gameObject.SetActive(false);
-            arrayPos = 29;
+            arrayPos = 41;
             //playerCont.moveSpeed = 5;
             Debug.Log("This start coRoutine Runs");
 
@@ -398,7 +459,7 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(7);
             //playerMoveScript.enabled = true;
             textPanal.gameObject.SetActive(false);
-            arrayPos = 29;
+            arrayPos = 41;
             playerCont.moveSpeed = 8;
             Debug.Log("This start coRoutine Runs");
 
@@ -430,7 +491,7 @@ namespace Alpha.Phases.What.Matters
             textPanal.gameObject.SetActive(false);
 
             positionChanged = false;
-            arrayPos = 29;
+            arrayPos = 41;
 
             playerCont.moveSpeed = 8;
             crossButton1.gameObject.SetActive(false);
@@ -448,9 +509,9 @@ namespace Alpha.Phases.What.Matters
             {
                 return;
             }
-
+           
             positionChanged = true;
-            arrayPos = 29;
+            arrayPos = modelArray.Length - 1;
         }
 
         public IEnumerator ChangeScene()
@@ -458,12 +519,13 @@ namespace Alpha.Phases.What.Matters
             yield return new WaitForSeconds(4);
             SceneManager.LoadScene("Stage 2 newspapers");
         }
-        /*
-        public void GoToPos10() //  this function fires to move the text box to posiiton 10 or 9 in the array.
+        
+        public IEnumerator GoToPos10() //  this function fires to move the text box to posiiton 10 or 9 in the array.
         {
+            yield return new WaitForSeconds(5);
             positionChanged = true;
-            arrayPos = 9;
-        }*/
+            arrayPos = 37;
+        }
 
         
     }

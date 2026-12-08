@@ -12,6 +12,7 @@ namespace Alpha.Phases.What.Matters
         public bool runOnceTwice;
         public Stage1TextManager textMan;
         public GameObject taskBar;
+        public GameObject triggerToHide;
         // public CameraMan camera;
 
 
@@ -30,12 +31,13 @@ namespace Alpha.Phases.What.Matters
                     textMan.arrayPos = 0;
                 }
 
-               /* if (MainGameManager.Instance.currentTask == 2)
+                if (MainGameManager.Instance.currentTask == 2)
                 {
                     taskBar.gameObject.SetActive(true);
                     textMan.positionChanged = true;
-                    textMan.arrayPos = 8;
-                }*/
+                    textMan.arrayPos = 28;
+                    triggerToHide.gameObject.SetActive(false);
+                }
 
                 runonce = true;
             }

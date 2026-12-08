@@ -106,9 +106,6 @@ namespace Alpha.Phases.What.Matters
                 textMan.positionChanged = true;
                 textMan.arrayPos = incorrectDialogue;
             }
-        }
-
-       
-
+        }        
     }
 }
