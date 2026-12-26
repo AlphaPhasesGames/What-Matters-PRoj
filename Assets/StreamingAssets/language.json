@@ -102,7 +102,7 @@
       "stage2Text13": 50,
       "stage2Text14": 140,
       "stage2Text15": 90,
-      "stage2Text16": 140,
+      "stage2Text16": 140
 
     }
   },
@@ -299,12 +299,19 @@
       "stage2Text1": "Welcome to laboratory 2",
       "stage2Text2": "Here we will experiment and examine different states of matter. The three common states of matter on Earth are: solid, liquid, and gas.",
       "stage2Text3": "The lab is a mess. Let's open the boxes and have a look at what is in them. Walk up to a box to interact with it.",
-      "stage2Text4": "We should look at this box first. Click the box to open it.",
+      "stage2Text4": "Click the box to open it.",
       "stage2Text5": "Oh excellent, the new Particle Scanner device has arrived. This will help us with our experiments. Let’s check out the other 3 boxes.",
-      "stage2Text6": "Oh look, a metal cube. Let’s click the Particle Scanner button to examine it.",
-      "stage2Text7": "This object is a solid. In a solid, the particles of matter are closely-spaced.",
+      "stage2Text6": "Oh look, a gold cube. Let’s click the Particle Scanner button to examine it.",
+      "stage2Text7": "This object is a solid. In a solid, the particles of matter are closely-spaced. The particles vibrate but remain in relatively fixed positions.",
       "stage2Text8": "The important thing to know is that solids have a definite shape and volume.",
-      "stage2Text9": "Let’s have a look in the other boxes."
+      "stage2Text9": "Let’s have a look in the other boxes.",
+      "stage2Text10": "This box contains a vial of water. Water is a liquid. Let’s press the Particle Scanner button to examine its particles.",
+      "stage2Text11": "In a liquid, particles are loosely joined together. They can move and slide past one another.",
+      "stage2Text12": "Liquids have a definite volume but do not have a definite shape. They can flow and take the shape of their container.",
+      "stage2Text13": "Let’s look in the next box.",
+      "stage2Text14": "This box contains a balloon filled with oxygen. Oxygen is a gas. Let’s press the Particle Scanner button to examine its particles.",
+      "stage2Text15": "In a gas, the particles of matter are widely spaced and can move freely in all directions.",
+      "stage2Text16": "Gases do not have a definite shape or volume. They spread out to fill their container, taking its shape and volume."
   },
 
   "ru": {
@@ -396,12 +403,19 @@
       "stage2Text1": "Welcome to laboratory 2",
       "stage2Text2": "Here we will experiment and examine different states of matter. The three common states of matter on Earth are: solid, liquid, and gas.",
       "stage2Text3": "The lab is a mess. Let's open the boxes and have a look at what is in them. Walk up to a box to interact with it.",
-      "stage2Text4": "We should look at this box first. Click the box to open it.",
+      "stage2Text4": "Click the box to open it.",
       "stage2Text5": "Oh excellent, the new Particle Scanner device has arrived. This will help us with our experiments. Let’s check out the other 3 boxes.",
-      "stage2Text6": "Oh look, a metal cube. Let’s click the Particle Scanner button to examine it.",
-      "stage2Text7": "This object is a solid. In a solid, the particles of matter are closely-spaced.",
+      "stage2Text6": "Oh look, a gold cube. Let’s click the Particle Scanner button to examine it.",
+      "stage2Text7": "This object is a solid. In a solid, the particles of matter are closely-spaced. The particles vibrate but remain in relatively fixed positions.",
       "stage2Text8": "The important thing to know is that solids have a definite shape and volume.",
-      "stage2Text9": "Let’s have a look in the other boxes."
+      "stage2Text9": "Let’s have a look in the other boxes.",
+      "stage2Text10": "This box contains a vial of water. Water is a liquid. Let’s press the Particle Scanner button to examine its particles.",
+      "stage2Text11": "In a liquid, particles are loosely joined together. They can move and slide past one another.",
+      "stage2Text12": "Liquids have a definite volume but do not have a definite shape. They can flow and take the shape of their container.",
+      "stage2Text13": "Let’s look in the next box.",
+      "stage2Text14": "This box contains a balloon filled with oxygen. Oxygen is a gas. Let’s press the Particle Scanner button to examine its particles.",
+      "stage2Text15": "In a gas, the particles of matter are widely spaced and can move freely in all directions.",
+      "stage2Text16": "Gases do not have a definite shape or volume. They spread out to fill their container, taking its shape and volume."
   }
  }
 

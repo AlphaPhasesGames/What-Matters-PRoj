@@ -17,6 +17,13 @@ namespace Alpha.Phases.What.Matters
         public TextMeshProUGUI stage2Text7;
         public TextMeshProUGUI stage2Text8;
         public TextMeshProUGUI stage2Text9;
+        public TextMeshProUGUI stage2Text10;        
+        public TextMeshProUGUI stage2Text11;
+        public TextMeshProUGUI stage2Text12;
+        public TextMeshProUGUI stage2Text13;
+        public TextMeshProUGUI stage2Text14;
+        public TextMeshProUGUI stage2Text15;
+        public TextMeshProUGUI stage2Text16;
 
         private void Awake()
         {
@@ -31,6 +38,13 @@ namespace Alpha.Phases.What.Matters
             stage2Text7.text = defs["stage2Text7"];
             stage2Text8.text = defs["stage2Text8"];
             stage2Text9.text = defs["stage2Text9"];
+            stage2Text9.text = defs["stage2Text10"];
+            stage2Text9.text = defs["stage2Text11"];
+            stage2Text9.text = defs["stage2Text12"];
+            stage2Text9.text = defs["stage2Text13"];
+            stage2Text9.text = defs["stage2Text14"];
+            stage2Text9.text = defs["stage2Text15"];
+            stage2Text9.text = defs["stage2Text16"];
         }
     }
 }

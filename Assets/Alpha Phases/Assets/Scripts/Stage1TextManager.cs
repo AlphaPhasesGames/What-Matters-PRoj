@@ -14,7 +14,7 @@ namespace Alpha.Phases.What.Matters
         public Stage1ExperiementTracker experimentTracker;
         public GameObject playerModel;
         public GameObject playerItself;
-        public GameObject scalesPanal;
+       // public GameObject scalesPanal;
         // public JournalOpenButton journalOpen;
         public bool hasScrolled;
         public GameObject currentTextSection;
@@ -307,7 +307,7 @@ namespace Alpha.Phases.What.Matters
                    // tankAnim.SetBool("floor", true);
                     break;
                 case 29:
-                    scalesPanal.gameObject.SetActive(true);
+                   // scalesPanal.gameObject.SetActive(true);
                     textPanal.gameObject.SetActive(true);
                     playerModel.gameObject.SetActive(false);
                     backwardsButton.gameObject.SetActive(false);
@@ -347,7 +347,7 @@ namespace Alpha.Phases.What.Matters
                     StartCoroutine(DelayTextButton());
                     break;
                 case 39:
-                    scalesPanal.gameObject.SetActive(false);
+                   // scalesPanal.gameObject.SetActive(false);
                     StartCoroutine(GoToStage2());
                     break;
                 case 40:
