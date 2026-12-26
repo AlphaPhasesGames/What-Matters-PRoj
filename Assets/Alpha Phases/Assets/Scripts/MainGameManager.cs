@@ -133,7 +133,7 @@ namespace Alpha.Phases.What.Matters
 
             if (gqSaveData.current_stage == 2)
             {
-                SceneManager.LoadScene("Stage 2 newspapers");
+                SceneManager.LoadScene("Level 2");
                 Debug.Log("Loaded Stage 1 Scene 2 Save");
             }
 

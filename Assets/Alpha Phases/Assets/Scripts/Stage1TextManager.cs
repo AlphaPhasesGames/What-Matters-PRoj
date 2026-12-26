@@ -348,6 +348,7 @@ namespace Alpha.Phases.What.Matters
                     break;
                 case 39:
                     scalesPanal.gameObject.SetActive(false);
+                    StartCoroutine(GoToStage2());
                     break;
                 case 40:
                     textPanal.gameObject.SetActive(false);
@@ -514,11 +515,6 @@ namespace Alpha.Phases.What.Matters
             arrayPos = modelArray.Length - 1;
         }
 
-        public IEnumerator ChangeScene()
-        {
-            yield return new WaitForSeconds(4);
-            SceneManager.LoadScene("Stage 2 newspapers");
-        }
         
         public IEnumerator GoToPos10() //  this function fires to move the text box to posiiton 10 or 9 in the array.
         {
@@ -526,8 +522,12 @@ namespace Alpha.Phases.What.Matters
             positionChanged = true;
             arrayPos = 37;
         }
+        public IEnumerator GoToStage2() //  this function fires to move the text box to posiiton 10 or 9 in the array.
+        {
+            yield return new WaitForSeconds(5);
+            SceneManager.LoadScene("Level 2");
+        }
 
-        
     }
 }
 

@@ -135,6 +135,11 @@ namespace Alpha.Phases.What.Matters
         public TextMeshProUGUI balloonProp3;
         public TextMeshProUGUI balloonProp4;
 
+        public TextMeshProUGUI predictionTitle;
+        public TextMeshProUGUI prediction1;
+        public TextMeshProUGUI prediction2;
+        public TextMeshProUGUI prediction3;
+
         private void Awake()
         {
             JSONNode defs = SharedState.LanguageDefs;
@@ -261,6 +266,12 @@ namespace Alpha.Phases.What.Matters
             balloonProp2.text = defs["stage1BalloonProp2"];
             balloonProp3.text = defs["stage1BalloonProp3"];
             balloonProp4.text = defs["stage1BalloonProp4"];
+
+            predictionTitle.text = defs["stage1Prediction"];
+            prediction1.text = defs["stage1Prediciton1"];
+            prediction2.text = defs["stage1Prediciton2"];
+            prediction3.text = defs["stage1Prediciton3"];
+
         }
 
 
